@@ -1,2 +1,3 @@
-# simple-sports-analytics-mpq9
-Automated issue comment bot repository
+# Simple Sports Analytics Mpq9
+
+Automated issue comment bot repository.
